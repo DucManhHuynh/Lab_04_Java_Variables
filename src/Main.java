@@ -31,6 +31,19 @@ public class Main {
         System.out.println("The product using doubles of " + doubleOperandA + " " + doubleOperandB +" is " + doubleProduct);
         System.out.println("The modulo using doubles of " + doubleOperandA + " " + doubleOperandB +" is " + doubleModulo);
 
+        System.out.println("\n");
+
+        boolean isCat = true;
+        System.out.println("The answer to is it a Cat is " + isCat);
+
+        int number = 43;
+        System.out.println("The number is " + number);
+
+        double balance = 1923.3;
+        System.out.println("Your balance is " + balance);
+
+        String catName = "Sam";
+        System.out.println("The cat's name is " + catName);
     }
 
 }
